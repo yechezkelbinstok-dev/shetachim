@@ -466,7 +466,7 @@ fieldset.ctl legend { padding: 0; margin-bottom: 7px; font: 600 10.5px var(--fon
 #card .cc-hive { position: relative; flex: none; }
 #card .cc-hive img { position: absolute; width: 34px; height: 34px; border-radius: 50%; object-fit: cover; background: var(--panel);
   box-shadow: 0 0 0 2px var(--panel), 0 1px 4px rgba(0,0,0,.22); }
-#card .cc-hive img.hd { box-shadow: 0 0 0 2px var(--panel), 0 0 0 3.5px color-mix(in srgb, var(--t) 75%, var(--ink) 25%), 0 1px 4px rgba(0,0,0,.22); }
+#card .cc-hive img.hd { width: 42px; height: 42px; margin: -4px; z-index: 1; box-shadow: 0 0 0 2px var(--panel), 0 0 0 3.5px color-mix(in srgb, var(--t) 75%, var(--ink) 25%), 0 1px 4px rgba(0,0,0,.22); } /* (the Rosh HaVaad a bit bigger than the others: owner, Nov 30) */
 #card .cc-vtext { min-width: 0; }
 #card .cc-vtext > .lbl { display: block; margin-bottom: 1px; color: var(--muted); font: 700 10px/1.4 var(--font-map); letter-spacing: .08em; text-transform: uppercase; }
 :root[lang="he"] #card .cc-vtext > .lbl { font-size: 11px; letter-spacing: 0; }
@@ -552,7 +552,7 @@ fieldset.ctl legend { padding: 0; margin-bottom: 7px; font: 600 10.5px var(--fon
 #card details.vaad-ph .vm-ph { flex: none; width: 32px; height: 32px; border-radius: 50%; object-fit: cover; background: var(--tile);
   box-shadow: 0 0 0 1.5px var(--panel), 0 1px 3px rgba(0,0,0,.2); }
 #card details.vaad-ph .vm-av { display: grid; place-items: center; color: var(--ink); font: 600 12px/1 var(--font-ui); background: color-mix(in srgb, var(--t) 40%, var(--panel)); }
-#card details.vaad-ph li.hd .vm-ph { box-shadow: 0 0 0 2px var(--panel), 0 0 0 3.5px color-mix(in srgb, var(--t) 75%, var(--ink) 25%), 0 1px 3px rgba(0,0,0,.2); }
+#card details.vaad-ph li.hd .vm-ph { width: 38px; height: 38px; margin-inline: -3px; box-shadow: 0 0 0 2px var(--panel), 0 0 0 3.5px color-mix(in srgb, var(--t) 75%, var(--ink) 25%), 0 1px 3px rgba(0,0,0,.2); }
 #card details.vaad-ph .vm-t { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
 #card details.vaad-ph .vm-n { display: flex; flex-wrap: wrap; align-items: center; gap: 0 7px; }
 #card details.vaad-ph .vm-n b { color: var(--ink); font-size: 14px; font-weight: 600; }

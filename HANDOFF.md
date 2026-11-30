@@ -18,6 +18,13 @@ fucking firecrawl idiot for when web fetch doesn't work" — anash.org answers W
 a page, go to Firecrawl at once (its image search finds photos with their pages; a page screenshot shows a blocked
 site's picture), don't keep retrying with curl (the classifier also blocks that as bot-check circumvention).
 
+## ▶ Nov 30: Virginia's Kranz an Executive Director; the Rosh HaVaad's face bigger (LIVE)
+- Owner: "Make yossel Kranz into executive director not head shliach": `headTitle: "Executive Director"` (Hebrew
+  מנהל כללי in data/hebrew/shetachim.json). headTitle had only meant a board ("Leadership"), which made the map label the
+  whole name: now only "Leadership"/הנהלה does (scripts/build-hebrew.mjs, scripts/export-svg.mjs), so his label stays
+  "Kranz". Owner: "when there's a Rosh havaad their circle should be a bit bigger then the other ppl": in the faces'
+  honeycomb 42 px, not 34, on top of the others (`.cc-hive img.hd`), and 38 px, not 32, in the opened members list.
+
 ## ▶ Nov 26: a mushroom on Staten Island's South Shore, Rabbi Eli Kogan's (LIVE)
 - Owner: "There's a kogan mushroom in South Staten island I don't think on the map so find". **Jewish Russian Learning
   Center** (`extra-us-staten-island-kogan`; Hebrew מרכז הלימוד היהודי־רוסי), 44 Oswald Place, Prince's Bay: Rabbi Eli

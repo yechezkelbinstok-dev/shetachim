@@ -30,7 +30,7 @@ for (const s of shetachim) {
   let lastName = h.head;
   if (/^משפחת /.test(h.head)) lastName = h.head.replace(/^משפחת /, '');
   else if (/;/.test(h.head)) lastName = h.head.split(/\s+—\s+/).pop().split(/;\s*/).map((n) => n.trim().split(/\s+/).pop()).join('; ');
-  else if (!s.headTitle && words.length > 1) lastName = hw.slice(words.length - 1).join(' ');
+  else if (s.headTitle !== 'Leadership' && words.length > 1) lastName = hw.slice(words.length - 1).join(' ');
   out.shetachim[s.id] = { name: h.name, short: h.short || [], headShliach: h.head, ...(h.mapHead ? { mapName: h.mapHead } : {}), lastName, ...(h.headTitle ? { headTitle: h.headTitle } : {}), ...(h.vaad ? { vaad: h.vaad } : {}) };
   if (s.vaad && !h.vaad) missing.push(`vaad of ${s.id}`);
 }

@@ -316,7 +316,7 @@ function nameForms(s) {
     return { full: [lines], offshore: name };
   }
   const words = name.split(/\s+/);
-  const personal = !s.headTitle && words.length > 1 && !/\b(family|of)\b|^(משפחת|הנהלת) /i.test(name);
+  const personal = !/^(Leadership|הנהלה)$/.test(s.headTitle || '') && words.length > 1 && !/\b(family|of)\b|^(משפחת|הנהלת) /i.test(name);
   // a Hebrew last name may be two words (שם טוב): as many as the Hebrew list's last name has
   const lastN = s.lastName && HEBREW ? s.lastName.split(/\s+/).length : 1;
   const last = words.slice(-lastN).join(' ');

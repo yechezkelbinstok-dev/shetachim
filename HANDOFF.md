@@ -18,6 +18,9 @@ fucking firecrawl idiot for when web fetch doesn't work" — anash.org answers W
 a page, go to Firecrawl at once (its image search finds photos with their pages; a page screenshot shows a blocked
 site's picture), don't keep retrying with curl (the classifier also blocks that as bot-check circumvention).
 
+## ▶ Dec 2: Zaltzman's Chabad Niagara (Niagara Falls, Ontario) kicked off, no longer a mushroom (LIVE)
+- Owner: "Zaltzman in Niagara kicked off". `extra-ca-niagara-falls`: `mushroom` → `formerly` (Kicked off Merkos).
+
 ## ▶ Nov 30: Virginia's Kranz an Executive Director; the Rosh HaVaad's face bigger (LIVE)
 - Owner: "Make yossel Kranz into executive director not head shliach": `headTitle: "Executive Director"` (Hebrew
   מנהל כללי in data/hebrew/shetachim.json). headTitle had only meant a board ("Leadership"), which made the map label the
@@ -78,7 +81,7 @@ site's picture), don't keep retrying with curl (the classifier also blocks that 
   Zion Friedman, second-in-command of Kansas City's Chabad House until a 1998 dispute: Jewish Post), and the Chai Center
   in Los Angeles (Schwartzie: Chabad rabbi at UCLA for 16 years, "split with the Chabad movement in the late 1980s":
   Jewish Journal 2017). Checked and left mushrooms (no sign they were ever under Merkos): Pil (San Francisco: "not
-  affiliated with Chabad", J. 2000), Engel (Cherry Creek), Zaltzman (Niagara), Lerman (Sag Harbor), Hendel (Marine Park:
+  affiliated with Chabad", J. 2000), Engel (Cherry Creek), Zaltzman (Niagara: kicked off since Dec 2, owner), Lerman (Sag Harbor), Hendel (Marine Park:
   Chabad news calls him a shliach), Illulian (Beverly Hills); not looked at: the meshichist houses, the shuls, Mill Basin.
 - **The two Cincinnati yeshivas are plain mushrooms** (owner: "Since when did I say those yeshivos used to be under
   merkoz ... Just put them as mushrooms"; earlier rounds tried a "Not under Merkos" label and the asparagus): **Yeshivas

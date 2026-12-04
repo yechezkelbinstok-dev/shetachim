@@ -4120,6 +4120,12 @@
     }
   ],
   "fixes": {
+    "237954": {
+      "personnel": [
+        { "title": "Rabbi", "firstName": "Yisroel", "lastName": "Wilhelm" }
+      ],
+      "why": "chabad.org lists no one at the Jewish Community of Vladivostok; FJC (fjc-fsu.org, Birobidzhan's first Torah scroll, 2025) and BeLaaz name Rabbi Yisrael Wilhelm of Vladivostok among the FJC (Rabbi Berel Lazar's federation) shluchim there (owner, Dec 4, 2026: \"Is wilhelm in Vladivostok under merkoz? If so please add him and his wife\"). His wife's name wasn't found."
+    },
     "119816": {"rename": {"Mordechai Silberberg": {"firstName": "Rabbi", "lastName": "Spencer"}, "Nechamie Silberberg": {"firstName": "Mrs.", "lastName": "Spencer"}}, "why": "owner (Oct 13): the Silberbergs are to be shown as \"Rabbi Spencer and Mrs. Spencer\", the family's nickname"},
     "117792": {"rename": {"Mordechai Silberberg": {"firstName": "Rabbi", "lastName": "Spencer"}, "Nechamie Silberberg": {"firstName": "Mrs.", "lastName": "Spencer"}}, "why": "owner (Oct 13): the Silberbergs are to be shown as \"Rabbi Spencer and Mrs. Spencer\", the family's nickname"},
     "4080686": {
